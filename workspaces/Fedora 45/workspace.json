@@ -14,7 +14,7 @@
   "compatibility": [
     {
       "version": "1.19.x",
-      "image": "fo5for/core-fedora-45:latest",
+      "image": "fo5for/fedora-45-desktop:latest",
       "uncompressed_size_mb": 3794,
       "available_tags": [
         "latest"
