@@ -15,7 +15,7 @@
     {
       "version": "1.19.x",
       "image": "fo5for/fedora-45-desktop:latest",
-      "uncompressed_size_mb": 3794,
+      "uncompressed_size_mb": 10400,
       "available_tags": [
         "latest"
       ]
