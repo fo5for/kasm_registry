@@ -1,0 +1,24 @@
+{
+  "description": "Fedora Linux aims to be on the leading edge of open-source technologies. It is the upstream source for Red Hat Enterprise Linux.",
+  "docker_registry": "https://index.docker.io/v1/",
+  "image_src": "fedora.svg",
+  "categories": [
+    "Desktop",
+    "Productivity",
+    "Development"
+  ],
+  "friendly_name": "Fedora 45",
+  "architecture": [
+    "amd64"
+  ],
+  "compatibility": [
+    {
+      "version": "1.19.x",
+      "image": "fo5for/core-fedora-45:latest",
+      "uncompressed_size_mb": 3794,
+      "available_tags": [
+        "latest"
+      ]
+    }
+  ]
+}
