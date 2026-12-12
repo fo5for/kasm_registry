@@ -7,11 +7,11 @@ const nextConfig = {
     name: 'fosfor\'s registry',
     description: 'My kasm workspaces',
     icon: '/img/logo.svg',
-    listUrl: 'https://fo5for.github.io/kasm-registry/',
+    listUrl: 'https://fo5for.github.io/kasm_registry/',
     contactUrl: 'https://github.com/fo5for/kasm_registry/issues',
   },
   reactStrictMode: true,
-  basePath: '/kasm-registry/1.0',
+  basePath: '/kasm_registry/1.0',
   trailingSlash: true,
   images: {
     unoptimized: true,
